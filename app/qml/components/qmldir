@@ -1,0 +1,9 @@
+singleton Theme 1.0 Theme.qml
+BodyText 1.0 BodyText.qml
+Icon 1.0 Icon.qml
+Pill 1.0 Pill.qml
+PillButton 1.0 PillButton.qml
+Header 1.0 Header.qml
+StepBar 1.0 StepBar.qml
+Footer 1.0 Footer.qml
+OrderDoneDialog 1.0 OrderDoneDialog.qml

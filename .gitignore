@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+model/benchmark/results/
+model/benchmark/test-data/images/*
+model/benchmark/test-data/labels/*
+!model/benchmark/test-data/**/.gitkeep
